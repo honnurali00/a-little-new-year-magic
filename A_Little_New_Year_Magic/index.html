@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0f7">
+  <meta name="description" content="A little New Year magic for everyone. Create and share a personalised 2027 wish!">
+  <title>A Little New Year Magic ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fredoka:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="sparkle-field" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="A Little New Year Magic home"><span class="brand-mark">✦</span> a little new year magic</a>
+    <a class="nav-cta" href="#make-a-wish">Make a wish <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-pill"><span class="pulse-dot"></span> A fresh page. A little more magic.</div>
+      <div class="hero-art" aria-hidden="true">
+        <span class="orb orb-a">✦</span><span class="orb orb-b">✧</span>
+        <span class="orb orb-c">♡</span><span class="orb orb-d">✦</span>
+        <span class="hero-year">2027</span>
+        <span class="hero-scribble">hello, new beginnings!</span>
+      </div>
+      <p class="eyebrow">THE COUNTDOWN TO NEW MEMORIES</p>
+      <h1>New year.<br><em>New magic.</em></h1>
+      <p class="hero-copy">New memories, unexpected adventures and the same questionable decisions. Let's make 2027 unforgettable. 💗</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="#make-a-wish">Create your wish <span>✦</span></a>
+        <a class="button button-quiet" href="#little-surprises">Explore the magic ↓</a>
+      </div>
+      <div class="scroll-note"><span></span> SCROLL A LITTLE, SMILE A LOT</div>
+    </section>
+
+    <section class="wish-section section" id="make-a-wish">
+      <div class="section-heading">
+        <p class="eyebrow">A LITTLE SOMETHING FOR SOMEONE</p>
+        <h2>Make someone's<br><em>2027 brighter.</em></h2>
+        <p>Create a funny New Year wish and send a little happiness (or harmless chaos) to anyone.</p>
+      </div>
+      <div class="creator-card">
+        <div class="form-side">
+          <div class="card-label"><span>✦</span> YOUR WISH STUDIO</div>
+          <label for="senderName">Your name <small>(optional)</small></label>
+          <input id="senderName" type="text" maxlength="35" placeholder="e.g. Your favourite human">
+          <label for="receiverName">Who is it for?</label>
+          <input id="receiverName" type="text" maxlength="35" placeholder="Everyone">
+          <label for="wishMessage">Add your own message <small>(optional)</small></label>
+          <textarea id="wishMessage" rows="3" maxlength="180" placeholder="May your snacks be unlimited and your problems be on airplane mode..."></textarea>
+          <button class="button button-primary full-button" id="generateBtn" type="button">Generate my funny wish <span>😂</span></button>
+          <p class="tiny-note">No account. No sign-up. Just good vibes.</p>
+        </div>
+        <div class="preview-side">
+          <div class="preview-top"><span>YOUR LITTLE CARD</span><span class="live-tag">LIVE PREVIEW</span></div>
+          <article class="wish-card" id="wishCard">
+            <div class="card-sparkle sparkle-1">✦</div><div class="card-sparkle sparkle-2">✧</div>
+            <div class="card-confetti">🎊</div>
+            <p class="card-overline">A VERY IMPORTANT ANNOUNCEMENT</p>
+            <h3>Happy New<br><em>Year 2027!</em></h3>
+            <p class="card-to" id="previewTo">To: Everyone 💗</p>
+            <p class="card-message" id="previewMessage">May 2027 bring you money, happiness, good health and the ability to wake up early without negotiating with your alarm clock. 😂</p>
+            <p class="card-signoff" id="previewFrom">With good vibes ✨</p>
+            <div class="card-bottom">NEW YEAR • NEW MEMORIES • SAME YOU</div>
+          </article>
+          <div class="share-actions">
+            <button class="button share-button" id="whatsappBtn" type="button">↗ Share on WhatsApp</button>
+            <button class="button copy-button" id="copyBtn" type="button">▢ Copy wish</button>
+          </div>
+          <p class="share-feedback" id="shareFeedback" aria-live="polite"></p>
+        </div>
+      </div>
+      <p class="privacy-note">Your wish is created in your browser. We don't store your message or personal details on a server.</p>
+    </section>
+
+    <section class="surprises-section section" id="little-surprises">
+      <div class="section-heading centered">
+        <p class="eyebrow">A FEW GOOD THINGS</p>
+        <h2>A tiny dose of <em>2027 energy.</em></h2>
+        <p>Because a new year deserves more than a calendar change.</p>
+      </div>
+      <div class="surprise-grid">
+        <article class="surprise-card prediction-card">
+          <div class="surprise-icon">🔮</div><p class="mini-label">YOUR TOTALLY ACCURATE PREDICTION</p>
+          <h3 id="predictionText">Your 2027 will contain at least one “I'll sleep early” lie.</h3>
+          <button class="text-button" id="predictionBtn" type="button">Predict my future ↗</button>
+        </article>
+        <article class="surprise-card resolution-card">
+          <div class="surprise-icon">📝</div><p class="mini-label">A REALISTIC RESOLUTION</p>
+          <h3 id="resolutionText">Drink more water. And stop opening the fridge like new food will appear.</h3>
+          <button class="text-button" id="resolutionBtn" type="button">Give me another ↗</button>
+        </article>
+        <article class="surprise-card envelope-card">
+          <div class="surprise-icon">💌</div><p class="mini-label">A NOTE FROM THE UNIVERSE</p>
+          <h3 id="secretText">You deserve good things. Yes, even if your room is a mess.</h3>
+          <button class="text-button" id="secretBtn" type="button">Open a little note ↗</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="closing-section section">
+      <div class="closing-stars">✦　✧　✦</div>
+      <p class="eyebrow">ONE LAST THING</p>
+      <h2>May your year be<br><em>soft, bright & a little silly.</em></h2>
+      <p>Here's to the people who make ordinary days feel special. Send them a wish. Make them smile. Spread a little magic.</p>
+      <a class="button button-primary" href="#make-a-wish">Make another wish ✨</a>
+      <div class="closing-footer">Made with a little extra sparkle <span>♡</span></div>
+    </section>
+  </main>
+
+  <footer class="footer"><span>© 2027 A Little New Year Magic</span><span>Be kind. Be silly. Keep sparkling. ✨</span></footer>
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+  <script src="js/script.js"></script>
+</body>
+</html>
